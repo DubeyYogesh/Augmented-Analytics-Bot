@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+shap
+lime
+fuzzywuzzy
+python-Levenshtein
+openpyxl
+catboost
